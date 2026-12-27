@@ -1,0 +1,13 @@
+*{box-sizing:border-box;margin:0;user-select:none;-webkit-user-select:none}
+html,body{height:100%;overflow:hidden;background:#1b0d2e;font-family:Georgia,serif}
+canvas{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100vw,133.33vh);height:min(75vw,100vh);touch-action:none;background:#000;box-shadow:0 0 30px #000}
+#overlay{position:fixed;inset:0;background:#000a;display:flex;align-items:center;justify-content:center;z-index:5;overflow:auto}
+#card{background:#fff3d6;color:#4a1d12;padding:24px;border-radius:18px;max-width:560px;width:92vw;text-align:center;line-height:1.5;border:4px solid #c9372a;margin:10px}
+#card h1{color:#c9372a;margin-bottom:6px}
+#card p{margin:6px 0}
+#card .how{text-align:left;font-size:15px;background:#ffe7a8;padding:10px 14px;border-radius:10px}
+button{margin:6px;padding:10px 22px;font-size:17px;border:0;border-radius:24px;background:#c9372a;color:#fff;cursor:pointer;font-family:inherit}
+button:hover:not(:disabled){background:#e04a3c}
+button:disabled{background:#999;cursor:not-allowed}
+button.lv{display:block;width:100%;text-align:left;margin:5px 0}
+button.alt{background:#6b4a2f}
